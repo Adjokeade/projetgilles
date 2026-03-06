@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — GILLES</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">G<span>ILLES</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-1 mt-3 mt-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="Apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-eyebrow fade-up">Mes réalisations</div>
+  <h1 class="fade-up" style="transition-delay:.1s">Mon <em>Portfolio</em></h1>
+  <p class="fade-up" style="transition-delay:.2s">
+    Chaque projet est une histoire de collaboration, de créativité et de résultats concrets. Découvrez mes meilleures réalisations.
+  </p>
+
+  <!-- Stats -->
+  <div class="stats-strip fade-up" style="transition-delay:.3s">
+    <div class="stat-item">
+      <div class="stat-num">+80</div>
+      <div class="stat-lbl">Projets réalisés</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">+40</div>
+      <div class="stat-lbl">Clients satisfaits</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">5</div>
+      <div class="stat-lbl">Ans d'expérience</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-lbl">Satisfaction client</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PORTFOLIO ══ -->
+<section class="filter-section portfolio-section">
+  <div class="container">
+
+    <!-- Filtres -->
+    <div class="filter-tabs fade-up">
+      <button class="filter-btn active" data-filter="all">Tout voir</button>
+      <button class="filter-btn" data-filter="logo">Logo & Branding</button>
+      <button class="filter-btn" data-filter="print">Print & Affiche</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+      <button class="filter-btn" data-filter="ui">UI & Mockups</button>
+    </div>
+
+    <!-- Grille -->
+    <div class="row g-3" id="portfolioGrid">
+
+      <!-- 1 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="logo" style="transition-delay:.05s">
+        <div class="port-card ratio-land"
+             data-img="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=900&q=85"
+             data-title="Identité Visuelle — Maison Élite"
+             data-tag="Logo & Branding · 2024">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=700&q=80" alt="Identité Maison Élite">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Logo & Branding · 2024</div>
+            <div class="port-title">Identité Visuelle — Maison Élite</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-md-6 col-lg-8 port-item fade-up" data-cat="print" style="transition-delay:.1s">
+        <div class="port-card ratio-wide"
+             data-img="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&q=85"
+             data-title="Campagne d'Affichage — Festival Cotonou"
+             data-tag="Print & Affiche · 2024">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&q=80" alt="Campagne Festival">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Print & Affiche · 2024</div>
+            <div class="port-title">Campagne d'Affichage — Festival Cotonou</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="social" style="transition-delay:.15s">
+        <div class="port-card ratio-sq"
+             data-img="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=900&q=85"
+             data-title="Pack Visuels Instagram — Boutique Mode"
+             data-tag="Social Media · 2024">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80" alt="Social Media Boutique">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Social Media · 2024</div>
+            <div class="port-title">Pack Visuels Instagram — Boutique Mode</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="ui" style="transition-delay:.2s">
+        <div class="port-card ratio-sq"
+             data-img="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=900&q=85"
+             data-title="Maquette App Mobile — FinTech Bénin"
+             data-tag="UI & Mockup · 2023">
+          <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600&q=80" alt="UI Fintech">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">UI & Mockup · 2023</div>
+            <div class="port-title">Maquette App Mobile — FinTech Bénin</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="logo" style="transition-delay:.25s">
+        <div class="port-card ratio-sq"
+             data-img="https://images.unsplash.com/photo-1558655146-d09347e92766?w=900&q=85"
+             data-title="Logo & Charte — Restaurant Chez Tata"
+             data-tag="Logo & Branding · 2023">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&q=80" alt="Logo Restaurant">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Logo & Branding · 2023</div>
+            <div class="port-title">Logo & Charte — Restaurant Chez Tata</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-md-12 col-lg-8 port-item fade-up" data-cat="print" style="transition-delay:.3s">
+        <div class="port-card ratio-wide"
+             data-img="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=1200&q=85"
+             data-title="Brochure Institutionnelle — ONG Afrique Verte"
+             data-tag="Print & Communication · 2023">
+          <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=900&q=80" alt="Brochure ONG">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Print & Communication · 2023</div>
+            <div class="port-title">Brochure Institutionnelle — ONG Afrique Verte</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="social" style="transition-delay:.35s">
+        <div class="port-card ratio-sq"
+             data-img="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=900&q=85"
+             data-title="Contenu LinkedIn — Cabinet Conseil"
+             data-tag="Social Media · 2023">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&q=80" alt="LinkedIn Cabinet">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Social Media · 2023</div>
+            <div class="port-title">Contenu LinkedIn — Cabinet Conseil</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="ui" style="transition-delay:.4s">
+        <div class="port-card ratio-land"
+             data-img="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=900&q=85"
+             data-title="Landing Page — Agence Immo Premium"
+             data-tag="UI & Web Design · 2022">
+          <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600&q=80" alt="Landing Immo">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">UI & Web Design · 2022</div>
+            <div class="port-title">Landing Page — Agence Immo Premium</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="col-md-6 col-lg-4 port-item fade-up" data-cat="logo" style="transition-delay:.45s">
+        <div class="port-card ratio-land"
+             data-img="https://images.unsplash.com/photo-1609921141835-710b7fa6e438?w=900&q=85"
+             data-title="Identité Complète — StartUp TechBénin"
+             data-tag="Logo & Branding · 2022">
+          <img src="https://images.unsplash.com/photo-1609921141835-710b7fa6e438?w=600&q=80" alt="Branding StartUp">
+          <div class="port-corner"></div>
+          <div class="port-overlay">
+            <div class="port-tag">Logo & Branding · 2022</div>
+            <div class="port-title">Identité Complète — StartUp TechBénin</div>
+            <div class="port-actions">
+              <button class="port-btn port-btn-gold lb-trigger"><i class="bi bi-zoom-in"></i> Voir</button>
+              <a href="Contact.html" class="port-btn port-btn-outline"><i class="bi bi-arrow-right"></i> Projet similaire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Voir plus -->
+    <div class="text-center mt-5 fade-up">
+      <a href="Contact.html" class="btn-gold">
+        <i class="bi bi-plus-lg"></i> Démarrer un projet similaire
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CLIENTS ══ -->
+<section class="clients-section">
+  <div class="container">
+    <div class="text-center mb-4">
+      <div class="section-label fade-up">Ils m'ont fait confiance</div>
+    </div>
+    <div class="row g-3 justify-content-center">
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.05s"><div class="client-logo">MAISON ÉLITE</div></div>
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.1s"><div class="client-logo">TECHBÉNIN</div></div>
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.15s"><div class="client-logo">ONG AVERDE</div></div>
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.2s"><div class="client-logo">CHEZ TATA</div></div>
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.25s"><div class="client-logo">FINCOOP</div></div>
+      <div class="col-6 col-md-4 col-lg-2 fade-up" style="transition-delay:.3s"><div class="client-logo">COTONOU FC</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TÉMOIGNAGES ══ -->
+<section class="temoignages-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label fade-up">Témoignages</div>
+      <h2 class="section-title text-center fade-up" style="transition-delay:.1s">Ce que disent<br>mes <em>clients</em></h2>
+    </div>
+
+    <!-- Témoignage vedette -->
+    <div class="testi-featured mb-5 fade-up" style="transition-delay:.1s">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="testi-stars mb-3">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <blockquote>
+            « Gilles a totalement transformé l'image de notre entreprise. Le logo, la charte, les supports print — tout est
+            <em>cohérent, professionnel et impactant</em>. Nos clients nous font régulièrement des compliments sur notre identité visuelle.
+            C'est un investissement qui a changé notre perception sur le marché. »
+          </blockquote>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80" class="testi-avatar" alt="Directeur">
+            <div>
+              <div class="testi-name">Kofi Mensah</div>
+              <div class="testi-role">Directeur Général — Maison Élite Bénin</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-flex justify-content-center">
+          <div style="text-align:center">
+            <div style="font-family:'Playfair Display',serif; font-size:6rem; color:var(--gold-dim); line-height:1">❝</div>
+            <div style="font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold)">Avis vérifié</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grille témoignages -->
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.1s">
+        <div class="testi-card">
+          <span class="testi-service-tag">Logo</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">
+            « Mon logo est exactement ce que j'imaginais, en mieux ! Gilles a su saisir l'essence de ma marque au premier briefing. Livraison rapide, communication excellente. Je recommande à 100%. »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" class="testi-avatar" alt="Cliente">
+            <div>
+              <div class="testi-name">Aminata Diallo</div>
+              <div class="testi-role">Fondatrice — Boutique Aminata Mode</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.2s">
+        <div class="testi-card">
+          <span class="testi-service-tag">Social Media</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">
+            « Depuis que Gilles gère nos visuels Instagram, notre engagement a doublé. Les templates sont magnifiques, cohérents et faciles à utiliser. Un vrai professionnel qui comprend les enjeux du digital. »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" class="testi-avatar" alt="Manager">
+            <div>
+              <div class="testi-name">Fatou Traoré</div>
+              <div class="testi-role">Community Manager — FinCoop</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.3s">
+        <div class="testi-card">
+          <span class="testi-service-tag">UI Design</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+          </div>
+          <p class="testi-text">
+            « La maquette de notre application est superbe. Gilles a livré en avance, les fichiers Figma sont bien organisés et les développeurs ont adoré la clarté du design. Collaboration au top ! »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" class="testi-avatar" alt="CTO">
+            <div>
+              <div class="testi-name">Sébastien Koffi</div>
+              <div class="testi-role">CTO — TechBénin</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.35s">
+        <div class="testi-card">
+          <span class="testi-service-tag">Print</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">
+            « Nos flyers ont fait sensation lors de notre événement. Gilles a respecté le brief à la lettre tout en apportant sa touche créative. Les retours des participants ont été unanimes. »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" class="testi-avatar" alt="Organisateur">
+            <div>
+              <div class="testi-name">Jean-Pierre Agbo</div>
+              <div class="testi-role">Organisateur — Festival Cotonou</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.4s">
+        <div class="testi-card">
+          <span class="testi-service-tag">Branding</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">
+            « Gilles a redesigné l'identité complète de notre ONG. Nouveau logo, brochure, site, tout est harmonieux. Nos partenaires internationaux ont immédiatement remarqué le changement de professionnalisme. »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" class="testi-avatar" alt="Directrice ONG">
+            <div>
+              <div class="testi-name">Mariam Ouédraogo</div>
+              <div class="testi-role">Directrice — ONG Afrique Verte</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.45s">
+        <div class="testi-card">
+          <span class="testi-service-tag">Logo</span>
+          <div class="testi-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">
+            « Très pro, très réactif et super créatif. Gilles a fait plusieurs propositions et a su s'adapter à mes retours avec beaucoup de patience. Mon restaurant a enfin l'image qu'il mérite. »
+          </p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" class="testi-avatar" alt="Restauratrice">
+            <div>
+              <div class="testi-name">Tata Célestine</div>
+              <div class="testi-role">Propriétaire — Restaurant Chez Tata</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-line fade-up"></div>
+    <h2 class="fade-up" style="transition-delay:.1s">Votre projet mérite<br>d'être dans ce <em>portfolio</em>.</h2>
+    <p class="fade-up" style="transition-delay:.2s">
+      Rejoignez mes clients satisfaits. Contactez-moi aujourd'hui pour transformer votre vision en réalité visuelle.
+    </p>
+    <div class="d-flex flex-wrap gap-3 justify-content-center fade-up" style="transition-delay:.3s">
+      <a href="Services.html" class="btn-gold"><i class="bi bi-grid-1x2"></i> Voir les services</a>
+      <a href="Contact.html" class="btn-outline-gold"><i class="bi bi-envelope"></i> Me contacter</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="container">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div>
+        <div class="brand mb-1">GILLES</div>
+        <p>© 2024 — Graphiste & Brand Designer</p>
+      </div>
+      <div class="socials">
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-behance"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-dribbble"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ LIGHTBOX ══ -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lb-close" id="lbClose"><i class="bi bi-x-lg"></i></button>
+    <button class="lb-nav lb-prev" id="lbPrev"><i class="bi bi-chevron-left"></i></button>
+    <button class="lb-nav lb-next" id="lbNext"><i class="bi bi-chevron-right"></i></button>
+    <img src="" alt="" id="lbImg">
+    <div class="lightbox-info">
+      <div>
+        <div class="lb-tag" id="lbTag"></div>
+        <div class="lb-title" id="lbTitle"></div>
+      </div>
+      <a href="Contact.html" class="btn-outline-gold" style="font-size:.7rem;padding:.5rem 1.2rem">
+        <i class="bi bi-arrow-right"></i> Projet similaire
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="portfolio.js"></script>
+</body>
+</html>

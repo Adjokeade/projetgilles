@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — GILLES</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="services.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">G<span>ILLES</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-1 mt-3 mt-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="Portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="Apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-eyebrow fade-up">Ce que je propose</div>
+  <h1 class="fade-up" style="transition-delay:.1s">Mes <em>Services</em><br>& Prestations</h1>
+  <p class="fade-up" style="transition-delay:.2s">
+    Du logo à la communication digitale complète — chaque prestation est pensée pour valoriser votre image de marque.
+  </p>
+</div>
+
+<!-- ══ SERVICES CARDS ══ -->
+<section class="services-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label fade-up">Prestations</div>
+      <h2 class="section-title text-center fade-up" style="transition-delay:.1s">Ce que je <em>réalise</em></h2>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Logo & Identité -->
+      <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:.1s">
+        <div class="service-card">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img"
+              src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80"
+              alt="Logo Design">
+            <span class="img-tag">Logo</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon"><i class="bi bi-pentagon"></i></div>
+            <h4>Logo & Identité Visuelle</h4>
+            <p>Création d'un logo professionnel et d'une charte graphique complète qui reflète l'ADN de votre marque.</p>
+            <ul class="includes-list">
+              <li><i class="bi bi-check-lg"></i> Logo en plusieurs variantes</li>
+              <li><i class="bi bi-check-lg"></i> Charte graphique (couleurs, typo)</li>
+              <li><i class="bi bi-check-lg"></i> Fichiers HD (AI, PDF, PNG, SVG)</li>
+              <li><i class="bi bi-check-lg"></i> 3 révisions incluses</li>
+            </ul>
+            <div class="price-tag">
+              <span class="from">À partir de</span>
+              <span class="amount">50 000</span>
+              <span class="currency">FCFA</span>
+            </div>
+            <div class="card-btns">
+              <button class="btn-gold-sm" onclick="openOrder('Logo & Identité Visuelle', '50 000 FCFA')">
+                <i class="bi bi-cart-plus"></i> Commander
+              </button>
+              <a href="Contact.html" class="btn-outline-sm">
+                <i class="bi bi-chat"></i> Demander un devis
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Print & Affiche -->
+      <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:.2s">
+        <div class="service-card">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img"
+              src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+              alt="Print Design">
+            <span class="img-tag">Print</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon"><i class="bi bi-easel2"></i></div>
+            <h4>Affiches & Print</h4>
+            <p>Flyers, affiches événementielles, catalogues, kakémonos et tout support imprimé au design soigné.</p>
+            <ul class="includes-list">
+              <li><i class="bi bi-check-lg"></i> Flyers recto/verso</li>
+              <li><i class="bi bi-check-lg"></i> Affiches A3 / A2 / A1</li>
+              <li><i class="bi bi-check-lg"></i> Fichiers prêts à l'impression</li>
+              <li><i class="bi bi-check-lg"></i> 2 révisions incluses</li>
+            </ul>
+            <div class="price-tag">
+              <span class="from">À partir de</span>
+              <span class="amount">15 000</span>
+              <span class="currency">FCFA</span>
+            </div>
+            <div class="card-btns">
+              <button class="btn-gold-sm" onclick="openOrder('Affiches & Print', '15 000 FCFA')">
+                <i class="bi bi-cart-plus"></i> Commander
+              </button>
+              <a href="Contact.html" class="btn-outline-sm">
+                <i class="bi bi-chat"></i> Demander un devis
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:.3s">
+        <div class="service-card">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img"
+              src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80"
+              alt="Social Media">
+            <span class="img-tag">Digital</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon"><i class="bi bi-phone"></i></div>
+            <h4>Social Media Design</h4>
+            <p>Visuels percutants pour Instagram, Facebook, LinkedIn et TikTok — templates réutilisables inclus.</p>
+            <ul class="includes-list">
+              <li><i class="bi bi-check-lg"></i> Pack de 10 visuels</li>
+              <li><i class="bi bi-check-lg"></i> Templates Canva/Figma</li>
+              <li><i class="bi bi-check-lg"></i> Formats optimisés par réseau</li>
+              <li><i class="bi bi-check-lg"></i> 2 révisions incluses</li>
+            </ul>
+            <div class="price-tag">
+              <span class="from">À partir de</span>
+              <span class="amount">25 000</span>
+              <span class="currency">FCFA</span>
+            </div>
+            <div class="card-btns">
+              <button class="btn-gold-sm" onclick="openOrder('Social Media Design', '25 000 FCFA')">
+                <i class="bi bi-cart-plus"></i> Commander
+              </button>
+              <a href="Contact.html" class="btn-outline-sm">
+                <i class="bi bi-chat"></i> Demander un devis
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UI / Mockups -->
+      <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:.4s">
+        <div class="service-card">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img"
+              src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600&q=80"
+              alt="UI Design">
+            <span class="img-tag">UI / UX</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon"><i class="bi bi-layout-text-window"></i></div>
+            <h4>UI & Mockups</h4>
+            <p>Maquettes et interfaces visuelles modernes pour vos projets web et mobile. Design propre et livrable.</p>
+            <ul class="includes-list">
+              <li><i class="bi bi-check-lg"></i> Maquette Figma complète</li>
+              <li><i class="bi bi-check-lg"></i> Prototype interactif</li>
+              <li><i class="bi bi-check-lg"></i> Guide de style UI</li>
+              <li><i class="bi bi-check-lg"></i> 3 révisions incluses</li>
+            </ul>
+            <div class="price-tag">
+              <span class="from">À partir de</span>
+              <span class="amount">80 000</span>
+              <span class="currency">FCFA</span>
+            </div>
+            <div class="card-btns">
+              <button class="btn-gold-sm" onclick="openOrder('UI & Mockups', '80 000 FCFA')">
+                <i class="bi bi-cart-plus"></i> Commander
+              </button>
+              <a href="Contact.html" class="btn-outline-sm">
+                <i class="bi bi-chat"></i> Demander un devis
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ PREMIUM SERVICE ══ -->
+<section class="premium-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label fade-up">Offre signature</div>
+      <h2 class="section-title text-center fade-up" style="transition-delay:.1s">Le pack <em>Branding Complet</em></h2>
+    </div>
+    <div class="premium-card fade-up">
+      <div class="premium-badge">⭐ Recommandé</div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <h3>Une identité de marque <em>clé en main</em></h3>
+          <p>
+            Pour les entreprises et entrepreneurs qui veulent aller plus loin : logo, charte complète,
+            supports print, visuels digitaux et mockups livrés en un seul package premium.
+            Tout ce dont vous avez besoin pour lancer ou relancer votre image.
+          </p>
+          <div class="premium-features">
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Logo + charte graphique</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Carte de visite</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Kakémono / Roll-up</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Pack Social Media 20 visuels</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Maquette landing page</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Guide de marque PDF</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> 5 révisions incluses</div>
+            <div class="premium-feat"><i class="bi bi-check-lg"></i> Livraison 7 jours</div>
+          </div>
+          <div class="price-tag mb-0" style="border:none;padding:0;margin-bottom:2rem">
+            <span class="from">Pack complet à partir de</span>
+            <span class="amount" style="font-size:2.2rem">200 000</span>
+            <span class="currency">FCFA</span>
+          </div>
+          <div class="d-flex flex-wrap gap-3">
+            <button class="btn-gold" onclick="openOrder('Pack Branding Complet', '200 000 FCFA')">
+              <i class="bi bi-cart-plus"></i> Commander ce pack
+            </button>
+            <a href="Contact.html" class="btn-outline-gold">
+              <i class="bi bi-chat-text"></i> Discuter du projet
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=700&q=80"
+               alt="Branding complet" class="premium-card-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESSUS ══ -->
+<section class="process-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label fade-up">Comment ça marche</div>
+      <h2 class="section-title text-center fade-up" style="transition-delay:.1s">Mon <em>processus</em> de travail</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 fade-up" style="transition-delay:.1s">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h5>Brief & Échange</h5>
+            <p>On discute de votre projet, vos objectifs, votre cible et votre budget via formulaire ou appel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up" style="transition-delay:.2s">
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h5>Devis & Validation</h5>
+            <p>Je vous envoie une proposition détaillée. Après accord, je commence la création.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up" style="transition-delay:.3s">
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h5>Création & Révisions</h5>
+            <p>Je réalise le design et vous présente les premières pistes. On affine ensemble.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up" style="transition-delay:.4s">
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h5>Livraison finale</h5>
+            <p>Vous recevez tous les fichiers dans les formats requis, prêts à l'emploi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PACKS TARIFAIRES ══ -->
+<section class="packs-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label fade-up">Tarifs</div>
+      <h2 class="section-title text-center fade-up" style="transition-delay:.1s">Choisissez votre <em>formule</em></h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Starter -->
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.1s">
+        <div class="pack-card">
+          <div class="pack-name">Starter</div>
+          <div class="pack-price">15 000 <span>FCFA</span></div>
+          <p class="pack-desc">Idéal pour un projet ponctuel simple.</p>
+          <ul class="pack-list">
+            <li><i class="bi bi-check-lg"></i> 1 flyer ou affiche</li>
+            <li><i class="bi bi-check-lg"></i> 2 révisions</li>
+            <li><i class="bi bi-check-lg"></i> Livraison 48h</li>
+            <li><i class="bi bi-check-lg"></i> Fichiers HD</li>
+            <li class="disabled"><i class="bi bi-x-lg"></i> Logo inclus</li>
+            <li class="disabled"><i class="bi bi-x-lg"></i> Pack social media</li>
+          </ul>
+          <button class="btn-gold-sm" onclick="openOrder('Pack Starter', '15 000 FCFA')">
+            <i class="bi bi-cart-plus"></i> Choisir ce pack
+          </button>
+        </div>
+      </div>
+
+      <!-- Pro (Featured) -->
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.2s">
+        <div class="pack-card featured">
+          <div class="pack-popular">Le plus populaire</div>
+          <div class="pack-name">Pro</div>
+          <div class="pack-price">75 000 <span>FCFA</span></div>
+          <p class="pack-desc">L'essentiel pour une vraie identité de marque.</p>
+          <ul class="pack-list">
+            <li><i class="bi bi-check-lg"></i> Logo + charte graphique</li>
+            <li><i class="bi bi-check-lg"></i> 3 supports print</li>
+            <li><i class="bi bi-check-lg"></i> Pack 10 visuels social</li>
+            <li><i class="bi bi-check-lg"></i> 3 révisions</li>
+            <li><i class="bi bi-check-lg"></i> Livraison 5 jours</li>
+            <li class="disabled"><i class="bi bi-x-lg"></i> Maquette UI</li>
+          </ul>
+          <button class="btn-gold-sm" onclick="openOrder('Pack Pro', '75 000 FCFA')">
+            <i class="bi bi-cart-plus"></i> Choisir ce pack
+          </button>
+        </div>
+      </div>
+
+      <!-- Premium -->
+      <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:.3s">
+        <div class="pack-card">
+          <div class="pack-name">Premium</div>
+          <div class="pack-price">200 000 <span>FCFA</span></div>
+          <p class="pack-desc">Tout inclus pour un lancement complet.</p>
+          <ul class="pack-list">
+            <li><i class="bi bi-check-lg"></i> Logo + charte complète</li>
+            <li><i class="bi bi-check-lg"></i> 5 supports print</li>
+            <li><i class="bi bi-check-lg"></i> Pack 20 visuels social</li>
+            <li><i class="bi bi-check-lg"></i> Maquette landing page</li>
+            <li><i class="bi bi-check-lg"></i> 5 révisions</li>
+            <li><i class="bi bi-check-lg"></i> Livraison 7 jours</li>
+          </ul>
+          <button class="btn-gold-sm" onclick="openOrder('Pack Premium', '200 000 FCFA')">
+            <i class="bi bi-cart-plus"></i> Choisir ce pack
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-line fade-up"></div>
+    <h2 class="fade-up" style="transition-delay:.1s">Un projet en tête ?<br>Parlons-en <em>maintenant</em>.</h2>
+    <p class="fade-up" style="transition-delay:.2s">
+      Remplissez le formulaire de contact ou passez commande directement. Réponse garantie sous 24h.
+    </p>
+    <div class="d-flex flex-wrap gap-3 justify-content-center fade-up" style="transition-delay:.3s">
+      <button class="btn-gold" onclick="openOrder('Service personnalisé', 'Sur devis')">
+        <i class="bi bi-cart-plus"></i> Passer une commande
+      </button>
+      <a href="Contact.html" class="btn-outline-gold">
+        <i class="bi bi-envelope"></i> Demander un devis
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="container">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div>
+        <div class="brand mb-1">GILLES</div>
+        <p>© 2024 — Graphiste & Brand Designer</p>
+      </div>
+      <div class="socials">
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-behance"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-dribbble"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MODAL COMMANDE ══ -->
+<div class="modal fade" id="orderModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-cart-plus me-2" style="color:var(--gold)"></i> Passer une commande</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+
+        <!-- Récap service -->
+        <div class="modal-service-recap">
+          <span class="s-name" id="modalServiceName">—</span>
+          <span class="s-price" id="modalServicePrice">—</span>
+        </div>
+
+        <div id="orderForm">
+          <div class="mb-3">
+            <label class="form-label">Nom complet <span style="color:var(--gold)">*</span></label>
+            <input type="text" class="form-control" id="oNom" placeholder="Votre nom">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email <span style="color:var(--gold)">*</span></label>
+            <input type="email" class="form-control" id="oEmail" placeholder="votre@email.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Téléphone / WhatsApp</label>
+            <input type="tel" class="form-control" id="oTel" placeholder="+229 97 00 00 00">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Délai souhaité</label>
+            <select class="form-select" id="oDelai">
+              <option value="" disabled selected>Choisir un délai</option>
+              <option>Urgent — 48h</option>
+              <option>Standard — 5 jours</option>
+              <option>Flexible — 2 semaines</option>
+            </select>
+          </div>
+          <div class="mb-0">
+            <label class="form-label">Précisions sur le projet</label>
+            <textarea class="form-control" id="oNote" rows="3" placeholder="Décrivez brièvement votre besoin..."></textarea>
+          </div>
+        </div>
+
+        <div class="order-success" id="orderSuccess">
+          <i class="bi bi-check-circle-fill"></i>
+          <h5>Commande envoyée !</h5>
+          <p>Merci pour votre confiance. Je vous recontacte sous 24h pour confirmer les détails de votre projet.</p>
+        </div>
+
+      </div>
+      <div class="modal-footer" id="orderFooter">
+        <button type="button" class="btn-outline-sm" style="width:auto" data-bs-dismiss="modal">Annuler</button>
+        <button type="button" class="btn-gold-sm" style="width:auto" onclick="submitOrder()">
+          <i class="bi bi-send"></i> Confirmer la commande
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="services.js"></script>
+</body>
+</html>
